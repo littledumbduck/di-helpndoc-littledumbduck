@@ -35,7 +35,7 @@
 -->
 <BorderPane fx:id="raiz" prefHeight="800.0" prefWidth="1280.0" stylesheets="@gymfit.css"
             xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
-            fx:controller="com.example.di_ud67_gymfit.GymFitController">
+            fx:controller="com.example.di_helpndoc_littledumbduck.GymFitController">
 
    <!-- ============ MENÚS + BARRA DE HERRAMIENTAS ============ -->
    <top>

@@ -1,8 +1,8 @@
-package com.example.di_ud67_gymfit;
+package com.example.di_helpndoc_littledumbduck;
 
-import com.example.di_ud67_gymfit.model.DatosPrueba;
-import com.example.di_ud67_gymfit.model.EstadoSocio;
-import com.example.di_ud67_gymfit.model.Socio;
+import com.example.di_helpndoc_littledumbduck.model.DatosPrueba;
+import com.example.di_helpndoc_littledumbduck.model.EstadoSocio;
+import com.example.di_helpndoc_littledumbduck.model.Socio;
 import javafx.application.Platform;
 import javafx.beans.binding.Bindings;
 import javafx.beans.binding.BooleanBinding;

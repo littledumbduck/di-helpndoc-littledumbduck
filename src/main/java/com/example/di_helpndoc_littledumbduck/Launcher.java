@@ -1,4 +1,4 @@
-package com.example.di_ud67_gymfit;
+package com.example.di_helpndoc_littledumbduck;
 
 import javafx.application.Application;
 

@@ -1,4 +1,4 @@
-package com.example.di_ud67_gymfit.model;
+package com.example.di_helpndoc_littledumbduck.model;
 
 import java.text.Collator;
 import java.time.LocalDate;

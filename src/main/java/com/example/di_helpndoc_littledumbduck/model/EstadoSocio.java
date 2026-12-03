@@ -1,4 +1,4 @@
-package com.example.di_ud67_gymfit.model;
+package com.example.di_helpndoc_littledumbduck.model;
 
 /** Situación de un socio en el gimnasio. */
 public enum EstadoSocio {
