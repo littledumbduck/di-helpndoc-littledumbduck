@@ -2,7 +2,7 @@
 
 * ¿Qué significan los distintos estados de un socio?
 
-Indican la situación actual de la cuota o suscripción del cliente dentro del gimnasio (por ejemplo: Activo si está al corriente de pago y puede acceder a las instalaciones, o Inactivo si ha causado baja temporal).
+Indican la situación actual de la cuota o suscripción del cliente dentro del gimnasio (por ejemplo: Activo si está al corriente de pago y puede acceder a las instalaciones, Congelado si ha pausado temporalmente su cuota, o De baja si ya no es socio).
 
 &nbsp;
 

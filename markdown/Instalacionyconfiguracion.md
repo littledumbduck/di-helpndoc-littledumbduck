@@ -2,7 +2,7 @@
 
 * El botón de play de IntelliJ no sale en verde y no puedo pulsarlo.
 
-Asegúrate de tener instalado Java 17 o superior en tu ordenador. Por consecuencia, comprueba que se ha instalado bien en el proyecto el SDK.
+Asegúrate de tener instalado [Java 21 o superior](<RequisitosInstalacion.md>) en tu ordenador. Además, comprueba que se ha instalado bien en el proyecto el SDK.
 
 &nbsp;
 
