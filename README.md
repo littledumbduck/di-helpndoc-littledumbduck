@@ -1,6 +1,6 @@
 # Manual de ayuda de GymFit Manager
 
-**Alumno/a:** [Nombre y apellidos]  
+**Alumno/a:** Alberto Larios Espina  
 **Usuario de GitHub:** littledumbduck  
 **Módulo:** Desarrollo de Interfaces · 2.º DAM  
 **Palabra del día:** Maricarmen ha dicho que no es necesaria la palabra del día
